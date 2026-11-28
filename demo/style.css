@@ -71,6 +71,45 @@ h1 {
   font-size: clamp(1.1rem, 2.5vw, 1.5rem);
 }
 
+.header-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.link-button {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1rem;
+  border: 1px solid #a65d37;
+  border-radius: 0.25rem;
+  color: #fff;
+  background: #a65d37;
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.link-button:hover {
+  border-color: #87472d;
+  background: #87472d;
+}
+
+.link-button-secondary {
+  color: #87472d;
+  background: transparent;
+}
+
+.link-button-secondary:hover {
+  color: #fff;
+}
+
 .demo-section {
   margin: 0 auto;
 }
@@ -212,6 +251,7 @@ button:hover {
 }
 
 button:focus-visible,
+a:focus-visible,
 input:focus-visible {
   outline: 3px solid #d9955b;
   outline-offset: 4px;
