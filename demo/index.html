@@ -44,6 +44,24 @@
     <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
+    <a
+      class="corner-link corner-link-github"
+      href="https://github.com/DavidAsrorxonov/dotbloom"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Dotbloom on GitHub (opens in a new tab)"
+    >
+      <span>GitHub</span>
+    </a>
+    <a
+      class="corner-link corner-link-docs"
+      href="https://github.com/DavidAsrorxonov/dotbloom#readme"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Dotbloom documentation (opens in a new tab)"
+    >
+      <span>Documentation</span>
+    </a>
     <main>
       <header class="page-header">
         <p class="eyebrow">A tiny image reveal library</p>
@@ -52,24 +70,42 @@
           <span>Dotbloom</span>
         </h1>
         <p class="tagline">Images, revealed in dots.</p>
-        <nav class="header-links" aria-label="Project links">
+        <div class="install-cta">
+          <div class="install-command">
+            <code>npm i dotbloom</code>
+            <button
+              id="copy-command"
+              class="copy-command"
+              type="button"
+              aria-label="Copy npm install command"
+            >
+              <svg
+                viewBox="0 0 20 20"
+                fill="none"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="7" y="7" width="10" height="11" rx="2" />
+                <path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+              </svg>
+              <span>Copy</span>
+            </button>
+          </div>
           <a
-            class="link-button"
-            href="https://github.com/DavidAsrorxonov/dotbloom"
+            class="npm-link"
+            href="https://www.npmjs.com/package/dotbloom"
             target="_blank"
             rel="noopener noreferrer"
           >
-            GitHub
+            View package on npm <span aria-hidden="true">↗</span>
           </a>
-          <a
-            class="link-button link-button-secondary"
-            href="https://github.com/DavidAsrorxonov/dotbloom#readme"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </nav>
+          <span
+            id="copy-status"
+            class="copy-status"
+            role="status"
+            aria-live="polite"
+          ></span>
+        </div>
       </header>
 
       <section class="demo-section" aria-labelledby="manual-heading">

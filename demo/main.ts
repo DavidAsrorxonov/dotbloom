@@ -16,6 +16,32 @@ function requiredImage(example: string): HTMLImageElement {
 
 const progressInput = requiredElement<HTMLInputElement>("#progress");
 const replayButton = requiredElement<HTMLButtonElement>("#replay");
+const copyCommandButton =
+  requiredElement<HTMLButtonElement>("#copy-command");
+const copyStatus = requiredElement<HTMLSpanElement>("#copy-status");
+const copyLabel = copyCommandButton.querySelector("span");
+if (!copyLabel) throw new Error("Missing copy command button label");
+
+let copyResetTimer: number | undefined;
+
+copyCommandButton.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText("npm i dotbloom");
+    copyLabel.textContent = "Copied";
+    copyStatus.textContent = "Install command copied to clipboard.";
+    copyCommandButton.setAttribute("aria-label", "Install command copied");
+
+    window.clearTimeout(copyResetTimer);
+    copyResetTimer = window.setTimeout(() => {
+      copyLabel.textContent = "Copy";
+      copyStatus.textContent = "";
+      copyCommandButton.setAttribute("aria-label", "Copy npm install command");
+    }, 2000);
+  } catch {
+    copyStatus.textContent =
+      "Couldn't copy. Select the command and copy it manually.";
+  }
+});
 
 const manualControllers = [
   reveal(requiredImage("halftone"), {
