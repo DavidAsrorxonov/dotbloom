@@ -1,0 +1,42 @@
+{
+  "name": "dotbloom",
+  "version": "0.1.0",
+  "description": "A tiny TypeScript library for revealing images with halftone and ordered dither effects.",
+  "type": "module",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "dev": "vite demo",
+    "demo:build": "vite build demo",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "image",
+    "halftone",
+    "dither",
+    "webgl",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
