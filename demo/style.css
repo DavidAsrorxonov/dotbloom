@@ -76,6 +76,22 @@ h1 {
   font-size: clamp(1.1rem, 2.5vw, 1.5rem);
 }
 
+.creator-signature {
+  margin: 0.6rem 0 0;
+  color: #766b5d;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.creator-signature a {
+  color: #87472d;
+  text-decoration: none;
+}
+
+.creator-signature a:hover {
+  text-decoration: underline;
+}
+
 .corner-link {
   position: fixed;
   z-index: 10;
