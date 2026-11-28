@@ -6,7 +6,7 @@ Dotbloom is a small, framework-agnostic TypeScript library that reveals an image
 
 ## Installation
 
-When Dotbloom is available on npm, install it with:
+Install Dotbloom from npm:
 
 ```sh
 npm install dotbloom
