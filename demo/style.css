@@ -12,6 +12,11 @@
   box-sizing: border-box;
 }
 
+::selection {
+  color: #fff;
+  background: #a65d37;
+}
+
 body {
   min-width: 320px;
   margin: 0;
