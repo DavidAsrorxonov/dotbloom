@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dotbloom.dovudkhon.com/sitemap.xml
